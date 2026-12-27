@@ -1,5 +1,7 @@
 <div align="center">
 
+# Moved to Codeberg: https://codeberg.org/857seif/FolderGuard
+This repo is now a read-only mirror. New commits, releases and issues are on Codeberg.
 
 
 # 🛡️ FolderGuard Ultimate
